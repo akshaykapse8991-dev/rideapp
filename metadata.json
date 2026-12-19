@@ -1,0 +1,6 @@
+{
+  "name": "RideMode",
+  "description": "High-contrast motorcycle ride-companion cockpit app with voice-first navigation, helmet media controls, hands-free call & message handling, ride tracking with GPX export, and crash detection SOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

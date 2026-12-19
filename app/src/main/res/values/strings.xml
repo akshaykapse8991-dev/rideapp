@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RideMode</string>
+    <string name="notification_listener_label">RideMode Message Reader</string>
+    <string name="media_listener_label">RideMode Media Controller</string>
+    <string name="tile_maps">MAPS</string>
+    <string name="tile_music">MUSIC</string>
+    <string name="tile_calls">CALLS</string>
+    <string name="tile_trips">TRIPS</string>
+    <string name="tile_settings">SETUP</string>
+    <string name="tile_sos">HOLD SOS</string>
+    <string name="action_back">BACK</string>
+    <string name="action_start_ride">START RIDE</string>
+    <string name="action_stop_ride">END RIDE</string>
+    <string name="crash_im_ok">I\'M OK</string>
+</resources>
